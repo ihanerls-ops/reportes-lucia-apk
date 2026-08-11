@@ -11,17 +11,17 @@ source.exclude_dirs = .git,.kivy,.buildozer,bin,__pycache__,tests
 
 version = 1.0.0
 
-requirements = python3,kivy==2.3.1,requests,certifi,google-auth,cryptography,pyasn1,pyasn1-modules
+requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.1,requests,certifi,google-auth,cryptography,pyasn1,pyasn1-modules
 
 orientation = landscape
 fullscreen = 1
 
 android.permissions = INTERNET
-android.api = 35
+android.api = 31
 android.minapi = 24
 android.ndk = 25b
 android.ndk_api = 24
-android.archs = arm64-v8a,armeabi-v7a
+android.archs = arm64-v8a
 android.accept_sdk_license = True
 android.private_storage = True
 
@@ -31,4 +31,3 @@ p4a.bootstrap = sdl2
 
 log_level = 2
 warn_on_root = 1
-

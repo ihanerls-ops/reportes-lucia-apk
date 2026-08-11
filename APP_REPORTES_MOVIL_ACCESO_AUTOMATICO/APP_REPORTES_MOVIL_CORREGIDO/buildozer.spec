@@ -24,7 +24,13 @@ android.ndk_api = 24
 android.archs = arm64-v8a
 android.accept_sdk_license = True
 android.private_storage = True
+# Configura python-for-android para omitir módulos problemáticos
+android.features = 
+p4a.bootstrap = sdl2
+p4a.skip_update = False
 
+# Agrega esto para omitir el módulo grp
+android.excluded_modules = grp,spwd
 p4a.bootstrap = sdl2
 
 [buildozer]

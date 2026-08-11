@@ -49,9 +49,7 @@ jobs:
           python3 -m pip install "cython<3" buildozer==1.6.0
       - name: Clean buildozer cache
         working-directory: APP_REPORTES_MOVIL_ACCESO_AUTOMATICO/APP_REPORTES_MOVIL_CORREGIDO
-        run: |
-          rm -rf .buildozer/
-          buildozer android clean
+        run: rm -rf .buildozer/
 
       - name: Build debug APK
         working-directory: APP_REPORTES_MOVIL_ACCESO_AUTOMATICO/APP_REPORTES_MOVIL_CORREGIDO

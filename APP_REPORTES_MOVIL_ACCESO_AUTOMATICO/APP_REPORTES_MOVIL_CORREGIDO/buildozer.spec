@@ -11,7 +11,7 @@ source.exclude_dirs = .git,.kivy,.buildozer,bin,__pycache__,tests
 
 version = 1.0.0
 
-requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.1,requests,certifi,google-auth,cryptography,pyasn1,pyasn1-modules
+requirements = python3==3.10.13,hostpython3==3.10.13,kivy==2.3.1,requests,certifi,google-auth,cryptography,pyasn1,pyasn1-modules
 
 orientation = landscape
 fullscreen = 1

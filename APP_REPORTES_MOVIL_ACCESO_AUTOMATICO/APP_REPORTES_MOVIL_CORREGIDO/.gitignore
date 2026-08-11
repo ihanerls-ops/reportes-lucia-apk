@@ -1,0 +1,7 @@
+.env
+*.keystore
+.buildozer/
+bin/
+.kivy/
+__pycache__/
+*.py[cod]

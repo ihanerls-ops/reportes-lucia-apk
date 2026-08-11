@@ -1,0 +1,3 @@
+cd C:\Galonajes\SERVER
+py -m pip install firebase-admin
+py sincronizador_turnos.py --validar
